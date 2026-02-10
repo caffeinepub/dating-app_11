@@ -1,0 +1,12 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication state, profile setup flow, and renders the appropriate page (landing, profile setup, or main app) based on user authentication and profile status.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including profile management, matching, messaging, and conversations with proper cache invalidation, importing Principal from @icp-sdk/core/principal.",
+  "frontend/src/pages/LandingPage.tsx": "Landing page with hero section, feature highlights, and login functionality for unauthenticated users.",
+  "frontend/src/pages/ProfileSetup.tsx": "Profile creation form for new users to set up their bio, age, interests, and upload photos.",
+  "frontend/src/pages/MainApp.tsx": "Main application shell with bottom navigation for switching between discover, matches, messages, and profile tabs.",
+  "frontend/src/pages/DiscoverPage.tsx": "Swipe-based profile discovery interface with like/pass actions and match celebration animation.",
+  "frontend/src/pages/MatchesPage.tsx": "Grid view of all mutual matches with profile cards showing photos, age, bio, and interests.",
+  "frontend/src/pages/MessagesPage.tsx": "Chat interface with conversation list and real-time messaging between matched users, importing Principal from @icp-sdk/core/principal.",
+  "frontend/src/pages/ProfilePage.tsx": "User profile view and edit functionality with photo management, bio editing, and interest updates.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring pink, purple, and blue gradient theme optimized for dating app aesthetics."
+}
